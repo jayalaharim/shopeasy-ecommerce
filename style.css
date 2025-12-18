@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #eaeded;
+}
+
+/* HEADER */
+.top-header {
+    background-color: #131921;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 420px;
+    background-image: url("https://img.freepik.com/free-vector/sale-up-50-off-vector_53876-57827.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    filter: blur(0px);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+/* HERO CONTENT */
+.hero-content {
+    position: relative;
+    color: white;
+    padding: 120px 60px;
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+}
+
+.hero-content button {
+    background-color: #ffd814;
+    border: none;
+    padding: 10px 22px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* MAIN CONTENT */
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+    margin-top: -80px;
+}
+
+/* CARDS */
+.products, .cart {
+    background: white;
+    width: 50%;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* PRODUCT ITEM */
+.product {
+    display: flex;
+    gap: 15px;
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+    align-items: center;
+}
+
+.product img {
+    width: 60px;
+    height: 60px;
+}
+
+/* PRODUCT TEXT */
+.product h3 {
+    color: #007185;
+}
+
+.product span {
+    font-weight: bold;
+    display: block;
+    margin: 6px 0;
+}
+
+/* BUTTONS */
+button {
+    background-color: #ffd814;
+    border: 1px solid #fcd200;
+    padding: 6px 14px;
+    cursor: pointer;
+}
+
+/* CART */
+.cart ul {
+    list-style: none;
+}
+
+.cart li {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.checkout {
+    width: 100%;
+    background-color: #ffa41c;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #131921;
+    color: #ccc;
+    text-align: center;
+    padding: 12px;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        margin-top: 0;
+    }
+
+    .products, .cart {
+        width: 100%;
+    }
+}
